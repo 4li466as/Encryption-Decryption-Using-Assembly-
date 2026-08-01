@@ -1,0 +1,19 @@
+# Object files
+*.obj
+*.o
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug files
+*.pdb
+*.ilk
+*.suo
+*.user
+*.map
+
+# OS generated files
+.DS_Store
+Thumbs.db
